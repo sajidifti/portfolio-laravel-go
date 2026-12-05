@@ -7,11 +7,11 @@ import (
 	"go.laravel.com/routing"
 	"go.laravel.com/web"
 
-	"app/handlers/welcome"
+	"app/handlers/portfolio"
 )
 
 func Web(route *routing.Router, cfg *config.Config) {
-	route.Get("/", welcome.Show)
+	route.Get("/", portfolio.Show)
 
 	route.Fallback(func(*web.Request) *web.Response {
 		return web.Abort(http.StatusNotFound)
